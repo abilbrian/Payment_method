@@ -1,0 +1,12 @@
+public class Payment {
+
+    // Method process biasa
+    public void process(int amount) {
+        System.out.println("Memproses pembayaran umum: Rp " + amount);
+    }
+
+    // Method OVERLOADING (parameter tambahan promoCode)
+    public void process(int amount, String promoCode) {
+        System.out.println("Memproses pembayaran: Rp " + amount + " dengan diskon kode " + promoCode);
+    }
+}
